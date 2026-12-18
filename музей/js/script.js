@@ -244,7 +244,6 @@ function initPlan() {
 function answerQuestion(text) {
     var q = text.toLowerCase();
 
-    // Где находится зал или служба
     var asksWhere = /где|на каком этаж|этаж|как пройти|найти/.test(q);
     if (asksWhere && !/адрес|добрат|проезд/.test(q)) {
         var found = MUSEUM.places.filter(function (p) {
