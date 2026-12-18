@@ -38,7 +38,7 @@ p { margin: 0 0 12px; }
 
 a { color: var(--accent); }
 
-/* Шапка */
+
 .site-header { border-bottom: 2px solid var(--text); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-size: 1.15rem; }
@@ -50,7 +50,7 @@ nav a:hover, nav a.active { background: var(--accent); color: var(--bg); }
 .theme-btn:hover { background: #ffc21f; }
 .menu-toggle { display: none; background: var(--accent); border: 2px solid var(--accent); border-radius: 6px; font: inherit; font-weight: bold; padding: 6px 14px; cursor: pointer; color: var(--bg); }
 
-/* Кнопки */
+
 .btn {
     display: inline-block;
     padding: 8px 16px;
@@ -70,7 +70,7 @@ nav a:hover, nav a.active { background: var(--accent); color: var(--bg); }
 .btn-small:hover { background: transparent; color: var(--accent); border-color: var(--accent); }
 .filter-btn.active { border-color: var(--text); text-decoration: underline; }
 
-/* Главная */
+
 .intro { padding: 12px 0 8px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; }
 .intro-img { width: 100%; height: auto; display: block; }
 .intro h1 { font-size: 2.4rem; max-width: 18ch; }
@@ -101,7 +101,7 @@ figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
 .contact-list { list-style: none; padding: 0; }
 .contact-list li { margin-bottom: 8px; }
 
-/* Услуги */
+
 #services-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
 .filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .card { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
@@ -117,7 +117,7 @@ th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: le
 th { border-bottom: 2px solid var(--text); font-weight: bold; }
 td:last-child, th:last-child { text-align: right; white-space: nowrap; }
 
-/* План */
+
 .plan-layout { display: grid; grid-template-columns: 2.2fr 1fr; gap: 24px; align-items: start; }
 .plan-layout .note { margin: 0; }
 .plan-box { border: 1px solid var(--line); background: var(--field); padding: 8px; }
@@ -134,7 +134,7 @@ td:last-child, th:last-child { text-align: right; white-space: nowrap; }
 .plan-svg .rt { font-size: 15px; }
 .plan-svg .rs { font-size: 12px; fill: var(--muted); }
 
-/* Формы */
+
 .form-row { margin-bottom: 12px; }
 label { display: block; margin-bottom: 3px; font-size: 0.95rem; }
 input, textarea, select {
@@ -161,12 +161,12 @@ body.dark .success { color: #8fd694; }
 .route-result { margin-top: 14px; }
 .route-result ol { padding-left: 20px; }
 
-/* Подвал */
+
 .site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 16px 0 24px; font-size: 0.9rem; color: var(--muted); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
 .footer-inner p { margin: 0; }
 
-/* Наверх */
+
 #to-top {
     position: fixed; right: 16px; bottom: 70px;
     width: 38px; height: 38px;
@@ -174,7 +174,7 @@ body.dark .success { color: #8fd694; }
     font: inherit; cursor: pointer; display: none; z-index: 60;
 }
 
-/* Помощник (чат) */
+
 #chat-toggle {
     position: fixed; right: 16px; bottom: 16px;
     padding: 8px 14px;
@@ -201,7 +201,7 @@ body.dark .success { color: #8fd694; }
 .chip { border: 1px solid var(--line); background: transparent; color: var(--text); padding: 2px 8px; font: inherit; font-size: 0.8rem; cursor: pointer; }
 .chip:hover { border-color: var(--accent); color: var(--accent); }
 
-/* Адаптивность */
+
 @media (max-width: 800px) {
     .two-col, .intro, .about-top, .plan-layout, #services-grid { grid-template-columns: 1fr; }
     .two-col { gap: 0; }
@@ -230,7 +230,7 @@ body.dark .success { color: #8fd694; }
     th, td { padding: 6px 4px; font-size: 0.9rem; }
 }
 
-/* ---------- Цветовое оформление ---------- */
+
 :root { --bg: #fbf5ea; --text: #2a211c; --muted: #6f6257; --accent: #9b2f2f; --line: #ead9bd; --field: #fffefa;
     --wine: #6e1f2a; --gold: #f2c14e; --teal: #0f6b6e; }
 body.dark { --bg: #171a24; --text: #eee8dc; --muted: #aaa69f; --accent: #f2c14e; --line: #363b4f; --field: #212637;
